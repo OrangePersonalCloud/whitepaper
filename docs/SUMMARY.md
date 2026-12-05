@@ -1,9 +1,23 @@
 # 目录
 
-* [Orange Personal Cloud 中文文库](README.md)
-* [一文读懂 OPC](overview.md)
+* [Orange Personal Crew 中文文库](README.md)
 
-## 中文白皮书
+## 中文白皮书 · 2026 年 12 月
+
+* [白皮书导读](whitepaper/2026/README.md)
+  * [第一章　时代趋势](whitepaper/2026/01-era.md)
+  * [第二章　工作范式](whitepaper/2026/02-operating-model.md)
+  * [第三章　中国机遇](whitepaper/2026/03-china.md)
+  * [第四章　OPC 解法](whitepaper/2026/04-workspace.md)
+  * [第五章　实战图鉴](whitepaper/2026/05-cases.md)
+  * [第六章　共建生态](whitepaper/2026/06-ecosystem.md)
+  * [附录　OPC 经济机制](whitepaper/2026/mechanisms.md)
+
+## 历史导读
+
+* [一文读懂 OPC · 2026 年 11 月](overview.md)
+
+## 历史白皮书 · 2026 年 11 月
 
 * [01 愿景：让个人云承接一项业务的成长](whitepaper/01-vision.md)
 * [02 个人云：项目持续工作的地方](whitepaper/02-personal-cloud.md)
@@ -24,7 +38,7 @@
 * [17 机制运行与结算细则](whitepaper/17-open-parameters.md)
 * [18 参考资料与阅读路径](whitepaper/18-references.md)
 
-## 百问百答
+## 历史百问百答 · 2026 年 11 月
 
 * [百问百答与完整 PDF](faq/README.md)
   * [项目定位与个人云](faq/01-personal-cloud.md)
