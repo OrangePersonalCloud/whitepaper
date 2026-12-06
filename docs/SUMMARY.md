@@ -38,9 +38,11 @@
 * [17 机制运行与结算细则](whitepaper/17-open-parameters.md)
 * [18 参考资料与阅读路径](whitepaper/18-references.md)
 
-## 历史百问百答 · 2026 年 11 月
+## 百问百答
 
-* [百问百答与完整 PDF](faq/README.md)
+* [最新版 PDF 与历史存档](faq/README.md)
+
+## 历史问答分章 · 2026 年 11 月
   * [项目定位与个人云](faq/01-personal-cloud.md)
   * [工作台、目标与任务](faq/02-workbench.md)
   * [多智能体、并发与版本](faq/03-agents-versions.md)
