@@ -1,8 +1,8 @@
 # Orange Personal Crew 中文文库
 
-[阅读 2026 年 12 月白皮书](docs/whitepaper/2026/README.md) · [查看 GitBook 目录](docs/SUMMARY.md)
+[阅读 2026 年 12 月白皮书](docs/whitepaper/2026/README.md) · [Read in English](docs/en/README.md) · [查看 GitBook 目录](docs/SUMMARY.md)
 
-新版按六章介绍一人公司趋势、AI 工作方式、地方生态、OPC 工作台、业务案例和伙伴合作，经济机制作为独立附录。2026 年 11 月的历史文档仍可通过目录查阅。
+新版按六章介绍一人公司趋势、AI 工作方式、地方生态、OPC 工作台、业务案例和伙伴合作，经济机制作为独立附录。[2026 年 11 月历史版本](https://github.com/OrangePersonalCloud/whitepaper/tree/a288ff04ddfd99d36e52cf67bbc2a65bb5376d9d/docs)。
 
 ## GitBook
 

@@ -4,18 +4,22 @@ description: 2026 年 12 月公开版本的服务核算、代币发行、资金�
 
 # 附录　OPC 经济机制
 
-本页汇总 2026 年 12 月项目公开课件的机制参数，单位随条目给出。产品服务按会员、任务与用量核算，代币经济模型另行记录链上资产。市场参数对应文档版本，实际执行状态以相应合约、链和区块为核验范围。[OPC 市场与机制课件](https://docs.google.com/presentation/d/1ZYzHDaOq1CRXEQUVrtZdSHSe1o6sMpH8xJf-PKb8trw/edit#slide=id.p) · [公开资料库](https://library.orangepilotcrew.com/)
+本页汇总截至 2026 年 12 月 6 日的项目公开课件的机制参数，单位随条目给出。产品服务按会员、任务与用量核算，代币经济模型另行记录链上资产。市场参数对应文档版本，实际执行状态以相应合约、链和区块为核验范围。[OPC 市场与机制课件](https://docs.google.com/presentation/d/1ZYzHDaOq1CRXEQUVrtZdSHSe1o6sMpH8xJf-PKb8trw/edit#slide=id.p) · [公开资料库](https://library.orangepilotcrew.com/)
 
 ## 发行与初始流动性
 
-| 用途 | 分配量 |
-| --- | ---: |
-| 奖励矿池 | 10 亿枚 OPC |
-| 初始 OPC/SIGN 池 | 3 亿枚 OPC |
-| 空投总上限 | 1,000 万枚 OPC |
-| 合计 | 13.1 亿枚 OPC |
+**OPC 发行总量为 13.1 亿枚（1,310,000,000 枚）。** 矿池、初始流动性和空投的数量及占比如下。
 
-价值 50 万 USDT 的 SIGN 与 3 亿枚 OPC 配对，模型初始参考价约为 **0.001667 USDT/枚 OPC**，公式为 50 万 USDT ÷ 3 亿枚 OPC。[市场与机制课件，第 4–5 页](https://docs.google.com/presentation/d/1ZYzHDaOq1CRXEQUVrtZdSHSe1o6sMpH8xJf-PKb8trw/edit#slide=id.p)
+| 用途 | 分配量 | 占总量 |
+| --- | ---: | ---: |
+| 奖励矿池 | 10 亿枚 OPC | 76.34% |
+| 初始 OPC/SIGN 池 | 3 亿枚 OPC | 22.90% |
+| 空投总上限 | 1,000 万枚 OPC | 0.76% |
+| **合计** | **13.1 亿枚 OPC** | **100%** |
+
+![OPC 共发行 13.1 亿枚，矿池 10 亿枚，初始流动性 3 亿枚，空投总上限 1,000 万枚](../../.gitbook/assets/opc-2026/token-distribution.png)
+
+价值 50 万 USDT 的 SIGN 与 3 亿枚 OPC 配对，模型初始参考价约为 **0.001667 USDT/枚 OPC**，公式为 50 万 USDT ÷ 3 亿枚 OPC。初始 LP 进入矿池。[市场与机制课件，第 4–5 页](https://docs.google.com/presentation/d/1ZYzHDaOq1CRXEQUVrtZdSHSe1o6sMpH8xJf-PKb8trw/edit#slide=id.p)
 
 ## 资金路径与回购
 
@@ -31,11 +35,13 @@ description: 2026 年 12 月公开版本的服务核算、代币发行、资金�
 
 动态奖励的额外预算为对应静态奖励的 **50%**，由合格推荐链参与分配。其预算权重为直推 **10%**、代数 **20%**、级差最高 **60%**、平级 **10%**。额度未用完时留在矿池。空投单列，在绑定邀请关系且累计入金达到 **100 USDT** 后，每地址可激活一次 **15 USDT 等值额度**，每日最多解锁 **2 USDT 等值 OPC**，并受剩余额度和整体上限约束。[市场与机制课件，第 9–17、23 页](https://docs.google.com/presentation/d/1ZYzHDaOq1CRXEQUVrtZdSHSe1o6sMpH8xJf-PKb8trw/edit#slide=id.p)
 
-| 静态与动态奖励领取方式 | 另外支付的等值 SIGN 手续费 |
-| --- | ---: |
-| 立即 | 20% |
-| 10 天 | 15% |
-| 20 天 | 10% |
+| 静态与动态奖励领取方式 | 另外支付的等值 SIGN 手续费 | 释放方式 |
+| --- | ---: | --- |
+| 立即 | 20% | 一次到账 |
+| 10 天 | 15% | 每满 24 小时释放 1/10 |
+| 20 天 | 10% | 每满 24 小时释放 1/20 |
+
+以上三档自 2026 年 12 月 6 日起适用于新申请。
 
 ## 卖出税、盈利税和费用分配
 
@@ -55,6 +61,6 @@ description: 2026 年 12 月公开版本的服务核算、代币发行、资金�
 
 ## 赎回与出局
 
-最近一笔入金满 **10 天**、账户未出局且累计收益不超过本轮投入的 **50%**，可申请本金赎回。可提额度 = 本轮投入 × **70%** − 累计收益。投入 1,000 USDT、累计收益 300 USDT 时，按此公式可提 400 USDT 等值。加投后重新计时。
+最近一笔入金满 **10 天**、账户未出局且累计收益不超过本轮投入的 **50%**，可免手续费申请本金赎回。可提额度 = 本轮投入 × **70%** − 累计收益。投入 1,000 USDT、累计收益 300 USDT 时，按此公式可提 400 USDT 等值。加投后重新计时。
 
 计入本轮的收益达到投入的 **2.5 倍**，结清当笔后停止新增奖励；此前已记账及进入分期的奖励按领取规则处理。空投单列。[市场与机制课件，第 20–23 页](https://docs.google.com/presentation/d/1ZYzHDaOq1CRXEQUVrtZdSHSe1o6sMpH8xJf-PKb8trw/edit#slide=id.p)
