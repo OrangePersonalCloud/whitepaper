@@ -18,6 +18,8 @@ description: Orange Personal Crew 白皮书，面向一人公司与小型经营�
 本文用 **一人公司** 指 One Person Company 及一人主理的小型业务形态，用 **OPC 工作台** 指 Orange Personal Crew 产品，用 **OPC 代币** 指市场模型中的链上资产。
 {% endhint %}
 
+[一文读懂 OPC](../../overview.md) · [百问百答 PDF](../../faq/README.md)
+
 ## 章节目录
 
 1. [时代趋势：一人公司如何扩大经营能力](01-era.md)

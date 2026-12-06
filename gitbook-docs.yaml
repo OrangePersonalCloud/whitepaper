@@ -4,9 +4,9 @@ site:
   structure:
     - type: space
       key: opc-docs-zh
-      title: 简体中文
+      title: OPC Documentation
       path: docs
       default: true
       content:
         directory: ./docs
-        language: zh
+        language: en

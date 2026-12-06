@@ -1,7 +1,18 @@
-# 目录
+# Contents
 
-* [Orange Personal Crew 中文文库](README.md)
+* [Orange Personal Crew Documentation](README.md)
 * [一文读懂 OPC](overview.md)
+
+## English
+
+* [OPC Whitepaper](en/README.md)
+  * [1. The one-person company](en/01-era.md)
+  * [2. Managing AI work](en/02-operating-model.md)
+  * [3. China and local startup ecosystems](en/03-china.md)
+  * [4. OPC Workspace](en/04-workspace.md)
+  * [5. Use cases](en/05-cases.md)
+  * [6. Production infrastructure](en/06-ecosystem.md)
+  * [Appendix: Token mechanics](en/mechanisms.md)
 
 ## 中文白皮书
 
@@ -32,17 +43,6 @@
 * [16 术语表](whitepaper/16-glossary.md)
 * [17 机制运行与结算细则](whitepaper/17-open-parameters.md)
 * [18 参考资料与阅读路径](whitepaper/18-references.md)
-
-## English
-
-* [OPC Whitepaper](en/README.md)
-  * [1. The one-person company](en/01-era.md)
-  * [2. Managing AI work](en/02-operating-model.md)
-  * [3. China and local startup ecosystems](en/03-china.md)
-  * [4. OPC Workspace](en/04-workspace.md)
-  * [5. Use cases](en/05-cases.md)
-  * [6. Production infrastructure](en/06-ecosystem.md)
-  * [Appendix: Token mechanics](en/mechanisms.md)
 
 ## 百问百答
 
