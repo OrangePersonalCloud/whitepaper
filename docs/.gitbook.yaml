@@ -2,29 +2,3 @@ root: ./
 structure:
   readme: README.md
   summary: SUMMARY.md
-redirects:
-  zhong-wen-bai-pi-shu/01-vision: whitepaper/2026/01-era.md
-  zhong-wen-bai-pi-shu/02-personal-cloud: whitepaper/2026/04-workspace.md
-  zhong-wen-bai-pi-shu/03-agent-collaboration: whitepaper/2026/04-workspace.md
-  zhong-wen-bai-pi-shu/04-context-integrations: whitepaper/2026/04-workspace.md
-  zhong-wen-bai-pi-shu/05-worktrees: whitepaper/2026/04-workspace.md
-  zhong-wen-bai-pi-shu/06-deployment: whitepaper/2026/04-workspace.md
-  zhong-wen-bai-pi-shu/07-marketplace: whitepaper/2026/06-ecosystem.md
-  zhong-wen-bai-pi-shu/08-sign-settlement: whitepaper/2026/06-ecosystem.md
-  zhong-wen-bai-pi-shu/10-liquidity: whitepaper/2026/mechanisms.md
-  zhong-wen-bai-pi-shu/11-rewards: whitepaper/2026/mechanisms.md
-  zhong-wen-bai-pi-shu/12-exit-tax: whitepaper/2026/mechanisms.md
-  zhong-wen-bai-pi-shu/13-examples: whitepaper/2026/05-cases.md
-  zhong-wen-bai-pi-shu/14-ecosystem: whitepaper/2026/06-ecosystem.md
-  zhong-wen-bai-pi-shu/15-team-community: whitepaper/2026/06-ecosystem.md
-  zhong-wen-bai-pi-shu/16-glossary: whitepaper/2026/mechanisms.md
-  zhong-wen-bai-pi-shu/17-open-parameters: whitepaper/2026/mechanisms.md
-  zhong-wen-bai-pi-shu/18-references: whitepaper/2026/README.md
-  bai-wen-bai-da/faq/01-personal-cloud: faq/README.md
-  bai-wen-bai-da/faq/02-workbench: faq/README.md
-  bai-wen-bai-da/faq/03-agents-versions: faq/README.md
-  bai-wen-bai-da/faq/04-publishing-context: faq/README.md
-  bai-wen-bai-da/faq/05-marketplace: faq/README.md
-  bai-wen-bai-da/faq/06-sign-opc: faq/README.md
-  bai-wen-bai-da/faq/07-economics: faq/README.md
-  bai-wen-bai-da/faq/08-channels-updates: faq/README.md
