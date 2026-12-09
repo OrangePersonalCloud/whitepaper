@@ -18,4 +18,4 @@ Orange Personal Crew (OPC) is an AI workspace for independent operators and smal
 
 [简体中文白皮书](whitepaper/2026/README.md) · [一文读懂 OPC](overview.md)
 
-[Official website](https://orangepersonalcloud.com/) · [Public library](https://library.orangepilotcrew.com/en/) · [Telegram community](https://t.me/OrangePersonalCloud)
+[Official website](https://opc.trade/) · [Public library](https://library.orangepilotcrew.com/en/) · [Telegram community](https://t.me/OrangePersonalCloud)

@@ -56,4 +56,4 @@ A pilot template or application can include a de-identified walkthrough, operati
 
 Start with one order, one customer follow-up, or one operating report. The operator approves the objective and the result, and the workspace retains tasks, deliverables, and feedback. The next round begins with what the operator learned from the previous one.
 
-[Official website](https://orangepersonalcloud.com/) · [Public library](https://library.orangepilotcrew.com/en/) · [GitHub](https://github.com/OrangePersonalCloud/whitepaper)
+[Official website](https://opc.trade/) · [Public library](https://library.orangepilotcrew.com/en/) · [GitHub](https://github.com/OrangePersonalCloud/whitepaper)

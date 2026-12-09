@@ -56,4 +56,4 @@ flowchart TD
 
 一人公司可以从一笔订单、一个客户跟进流程或一张经营表开始。经营者确认目标与结果，工作台将任务、产物和反馈留在同一项目里。下一轮工作由上一次经营判断提供起点，已经验收的做法可以被更多业务复用。
 
-[OPC 官网](https://orangepersonalcloud.com/) · [公开资料库](https://library.orangepilotcrew.com/) · [GitHub](https://github.com/OrangePersonalCloud/whitepaper)
+[OPC 官网](https://opc.trade/) · [公开资料库](https://library.orangepilotcrew.com/) · [GitHub](https://github.com/OrangePersonalCloud/whitepaper)
