@@ -4,7 +4,7 @@ description: Current supply, liquidity, rewards, fees, redemption, and exit rule
 
 # Appendix · OPC token mechanics
 
-This appendix describes the public market model as of December 6, 2026. Membership, task credits, and service usage are accounted for in the product. The market model records on-chain assets separately. A contract's execution can be checked against the relevant chain, deployment, and block. [OPC Market and Mechanisms, English edition](https://docs.google.com/presentation/d/19sdHEcaLFji-_1x3-bqHkw_PN0l7SqjGi3XHkViOnTM/edit)
+This appendix describes the public market model as of December 10, 2026. Membership, task credits, and service usage are accounted for in the product. The market model records on-chain assets separately. A contract's execution can be checked against the relevant chain, deployment, and block. [OPC Market and Mechanisms, English edition](https://docs.google.com/presentation/d/19sdHEcaLFji-_1x3-bqHkw_PN0l7SqjGi3XHkViOnTM/edit)
 
 ## Supply and initial liquidity
 
@@ -34,6 +34,12 @@ Under the published model, **0.1%** of the liquidity position held by the mining
 Static rewards are settled by UTC calendar day. The principal multiplied by the daily rate is converted into a quantity of OPC at the settlement price. The initial daily rate in the public model is **1%**, within a **0.5%–1%** range. A 24-hour price increase of at least 20% multiplies the following day's rate by 0.8. A decrease of at least 20% multiplies it by 1.2. The result stays within the published range.
 
 Dynamic rewards have a separate budget equal to **50%** of the corresponding static reward. The allocation is **10%** for eligible direct referrals, **20%** for generation bonuses, up to **60%** for rank differentials, and **10%** for the same-rank bonus. Undistributed amounts remain in the mining pool. Airdrops are separate. An address with a linked referral and cumulative deposits of **100 USDT** can activate a one-time allocation worth **15 USDT**, unlocking up to **2 USDT worth of OPC** per day, subject to its remaining allocation and the overall cap. [English market deck, slides 9–17 and 23](https://docs.google.com/presentation/d/19sdHEcaLFji-_1x3-bqHkw_PN0l7SqjGi3XHkViOnTM/edit)
+
+Team rank differentials use ranks immediately before settlement. The rates for V1 through V8 are 10%, 20%, 30%, 40%, 45%, 50%, 55% and 60% of the dynamic budget, respectively.
+
+Moving up the referral chain, find the first two consecutive eligible sponsors who share a rank of V4 or higher. The higher of the two receives 10% of the dynamic budget as the same-rank bonus.
+
+Suppose D (V1) generates a dynamic budget of 50 OPC and all sponsors qualify. C (V2) directly referred D and receives 10 OPC (50 × 20%) plus a direct referral reward of 5 OPC, for a total of 15 OPC. B (V3) receives 5 OPC (50 × (30% − 20%)) and A (V4) receives 5 OPC (50 × (40% − 30%)) in rank differentials.
 
 | Claim option for static and dynamic rewards | Fee paid separately in equivalent SIGN | Release |
 | --- | ---: | --- |
