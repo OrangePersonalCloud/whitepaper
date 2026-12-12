@@ -4,6 +4,13 @@ description: The Orange Personal Crew whitepaper for one-person businesses and s
 
 # Orange Personal Crew Whitepaper
 
+**OPC is live · December 11, 2026**
+
+[opc.trade](https://opc.trade) · Ask your team leader for your Genesis invitation link.
+
+OPC token contract address: `0xF5ACFF82e90b3aaf46B11E8E115aaaf1F31BfDD9`
+
+
 ![An orange ring connects several components on the Orange Personal Crew whitepaper cover](../.gitbook/assets/opc-2026/banner.jpg)
 
 ## From business data to delivery with AI teams

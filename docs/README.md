@@ -5,6 +5,13 @@ cover: .gitbook/assets/opc-2026/banner.jpg
 
 # Orange Personal Crew Documentation
 
+**OPC is live · December 11, 2026**
+
+[opc.trade](https://opc.trade) · Ask your team leader for your Genesis invitation link.
+
+OPC token contract address: `0xF5ACFF82e90b3aaf46B11E8E115aaaf1F31BfDD9`
+
+
 Orange Personal Crew (OPC) is an AI workspace for independent operators and small teams. Operators use business data to set priorities, a lead AI agent coordinates delivery, and company memory retains approved results and feedback.
 
 ## OPC Whitepaper

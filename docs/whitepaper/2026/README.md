@@ -4,6 +4,13 @@ description: Orange Personal Crew 白皮书，面向一人公司与小型经营�
 
 # Orange Personal Crew 白皮书
 
+**OPC 正式上线 · 2026 年 12 月 11 日**
+
+[opc.trade](https://opc.trade) · 创世邀请链接请向所属团队的团队长领取。
+
+OPC 代币合约地址: `0xF5ACFF82e90b3aaf46B11E8E115aaaf1F31BfDD9`
+
+
 ![橙色环形结构连接多个协作单元，Orange Personal Crew 白皮书封面](../../.gitbook/assets/opc-2026/banner.jpg)
 
 ## 从经营数据到 AI 团队交付
